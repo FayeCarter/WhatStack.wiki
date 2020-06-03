@@ -1,6 +1,6 @@
 # Tools used during the project
 
-## Miro
+## [Miro](https://miro.com/)
 
 ![A screenshot of our miro board](./miro-screenshot.png)
 
